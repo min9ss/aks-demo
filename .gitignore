@@ -1,0 +1,13 @@
+# Logs
+log/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Docker
+*.tar
